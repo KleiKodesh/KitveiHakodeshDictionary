@@ -74,13 +74,6 @@ def export(db_path):
     step(f"links.tsv: dangling rows (word id missing) = {sum(1 for r in rows if r[3] is None or r[4] is None)}")
     step(f"links.tsv: {len(rows)} rows")
 
-    tsv.write(os.path.join(SOURCE, "seforim_headword_book.tsv"), ["id", "title"],
-              con.execute("SELECT id, title FROM seforim_headword_book ORDER BY id"))
-    rows = con.execute(
-        "SELECT source, bookId, lineIndex, word FROM seforim_headword ORDER BY rowid").fetchall()
-    tsv.write(os.path.join(SOURCE, "seforim_headword.tsv"),
-              ["source", "bookId", "lineIndex", "word"], rows)
-    step(f"seforim_headword.tsv: {len(rows)} rows")
     # Query-planner statistics, kept as-is so the build reproduces the DB exactly.
     tsv.write(os.path.join(SOURCE, "sqlite_stat1.tsv"), ["tbl", "idx", "stat"],
               con.execute("SELECT tbl, idx, stat FROM sqlite_stat1 ORDER BY tbl, idx"))

@@ -79,11 +79,6 @@ def build(out):
     con.executemany("INSERT INTO link (word_id, target_id, kind_id) VALUES (?,?,?)", links)
     step(f"link <- links.tsv: {len(links)} rows")
 
-    load("seforim_headword_book.tsv", "seforim_headword_book", ["id", "title"],
-         lambda r: (int(r[0]), r[1]))
-    load("seforim_headword.tsv", "seforim_headword", ["source", "bookId", "lineIndex", "word"],
-         lambda r: (r[0], int(r[1]), int(r[2]), r[3]))
-
     # sqlite_sequence follows max(id) on insert; the original DB matches that.
     con.commit()
     # Restore the recorded planner statistics (ANALYZE on a tiny table creates sqlite_stat1).

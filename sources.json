@@ -148,17 +148,6 @@
       "feeds": ["link: source/links.tsv", "link_kind: source/link_kind.tsv"]
     },
     {
-      "id": "seforim_headword_index",
-      "name": "Reference-work headword index",
-      "description": "Headword positions of five reference works inside seforim.db, made by import/build_seforim_headword_index.py.",
-      "origin": "Otzaria library seforim.db (SeforimLibrary schema 6); library version used was not recorded",
-      "pin": "frozen: extracted from Dictionary.db on 2026-11-03",
-      "sha256": null,
-      "license": "index only (titles + line numbers + headword tokens); attribution: Otzaria project",
-      "fetch": null,
-      "feeds": ["seforim_headword: source/seforim_headword.tsv", "seforim_headword_book: source/seforim_headword_book.tsv"]
-    },
-    {
       "id": "schema_and_kinds",
       "name": "Schema, source kinds, planner statistics",
       "description": "Table definitions, source_kind names, sqlite_stat1.",

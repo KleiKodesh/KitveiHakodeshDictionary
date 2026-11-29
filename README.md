@@ -26,7 +26,6 @@ publishes no releases.
 | `source/senses/source_NN.tsv` | the senses of source_kind NN (one file per source) |
 | `source/sense_rank.tsv` | display order of a word's senses (`sense.rank`; today: abbreviations ranked by Dicta) |
 | `source/links.tsv` | links between words (ids authoritative, headwords for reading) |
-| `source/seforim_headword*.tsv` | headword index into reference works in seforim.db |
 | `source/sqlite_stat1.tsv` | query-planner statistics |
 | `sources.json` | manifest: origin, pin, sha256, license, fetch script, what each source feeds |
 | `fetch/fetch_sources.py` | downloads the re-fetchable sources, verifies sha256 |
