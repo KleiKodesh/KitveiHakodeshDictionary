@@ -157,6 +157,7 @@
       "license": "own work",
       "fetch": null,
       "feeds": ["source/schema.sql", "source/source_kind.tsv", "source/sqlite_stat1.tsv", "source/words.tsv"]
-    }
+    },
+    {"id": "torani_curated", "name": "Curated words from the Torani word list", "description": "Words of a Hebrew/Aramaic word list that Dictionary.db lacked, with meanings checked against commentaries and Talmud explanations, plus abbreviation readings. Stored as senses with no source label (source_id NULL).", "origin": "own work (import/torani_curated/entries.jsonl)", "pin": "frozen: curated 2026-12-20", "sha256": "91eb3c5abe357f106f0dffe74bb1211644dee61b888a2ac9b279b3969cfc0577", "license": "own work", "fetch": null, "feeds": ["source/words.tsv", "source/senses/source_none.tsv"]}
   ]
 }
